@@ -2,8 +2,6 @@
  
 An interactive Power BI dashboard that analyzes about 35,000 hospital encounters from 1,049 patients (2011-2021): who is being treated, where, at what cost, and how often inpatients return.
  
-![Executive Summary](screenshots/executive-summary.png)
- 
 > **Note:** The data is synthetic (generated with Synthea). No real patients are involved, and the findings describe this dataset, not real hospitals.
  
 ---
@@ -46,8 +44,6 @@ Hospital administrators need one view of patient activity and cost. Without it, 
 ## Data model
  
 A star schema with `encounters` as the fact table.
- 
-![Data model](screenshots/data-model.png)
  
 | From (one) | To (many) |
 |---|---|
